@@ -1,0 +1,20 @@
+{
+  "name": "NetguY Radio",
+  "short_name": "NetguY Radio",
+  "description": "Magyarországi és erdélyi magyar rádiók élő adása egy helyen.",
+  "lang": "hu",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["music", "entertainment", "news"],
+  "icons": [
+    { "src": "icons/icon-192.png?v=7", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png?v=7", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png?v=7", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
